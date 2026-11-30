@@ -89,6 +89,7 @@
     dig
     k9s
     drawio
+    awscli2
   ];
 
   hardware.nvidia.prime = {
