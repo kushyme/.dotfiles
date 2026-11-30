@@ -90,6 +90,7 @@
     k9s
     drawio
     awscli2
+    dbeaver-bin
   ];
 
   hardware.nvidia.prime = {
