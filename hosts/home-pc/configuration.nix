@@ -114,6 +114,12 @@
 
   system.stateVersion = hostVariables.stateVersion;
 
+  fileSystems."/mnt/games" = {
+    device = "/dev/disk/by-label/games";
+    fsType = "ext4";
+    options = [ "nofail" "x-systemd.device-timeout=5s" ];
+  };
+  
   swapDevices = [
     {
       device = "/swapfile";
