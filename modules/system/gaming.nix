@@ -24,6 +24,8 @@
       remotePlay.openFirewall = true;
       package = pkgs.steam.override {
         extraPkgs = pkgs: [pkgs.attr pkgs.pipewire pkgs.pkgsi686Linux.pipewire];
+        # Steam-Sandbox sieht /mnt sonst nicht -> Spiele-SSD unter /mnt/games durchreichen
+        extraBwrapArgs = ["--bind" "/mnt/games" "/mnt/games"];
       };
     };
   };

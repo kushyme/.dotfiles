@@ -117,7 +117,7 @@
   fileSystems."/mnt/games" = {
     device = "/dev/disk/by-label/games";
     fsType = "ext4";
-    options = [ "nofail" "x-systemd.device-timeout=5s" ];
+    options = [ "nofail" "x-systemd.device-timeout=5s" "x-gvfs-show" "x-gvfs-name=Games" ];
   };
   
   swapDevices = [
