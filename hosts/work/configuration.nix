@@ -71,7 +71,6 @@
       '';
     })
     unstable.bruno
-    discord
     keepassxc
     vscode-with-extensions
     obsidian

@@ -35,7 +35,7 @@ in
           default.modules.systemSettings
           // {
             gaming = false;
-            virtualization = false;
+            virtualization = true;
           };
       };
     git =
